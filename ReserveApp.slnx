@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="Reserve.BLL/Reserve.BLL.csproj" />
+  <Project Path="Reserve.DAL/Reserve.DAL.csproj" />
   <Project Path="Reserve/Reserve.csproj" />
 </Solution>
